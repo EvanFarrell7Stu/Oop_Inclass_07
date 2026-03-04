@@ -18,5 +18,7 @@ public class BookingController {
         return ResponseEntity.status(HttpStatus.CREATED.body(saved);
     }
 
-    @GetMapping("/all-bookings")
+    @GetMapping("/all-bookings"){
+        public ResponseEntity
+    }
 }
